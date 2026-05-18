@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn more about [Your Name], my background, and my journey in web development.">
+    <title>About Me | [Your Name] Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <header role="banner">
+        <nav aria-label="Main Navigation">
+            <div class="logo">
+                <a href="index.html" aria-label="Home"><strong>Portfolio.</strong></a>
+            </div>
+            <div class="nav-controls">
+                <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme" aria-pressed="false">🌓</button>
+                <button id="menuToggle" class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" aria-current="page">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content" role="main">
+        <section class="reveal" aria-labelledby="about-heading">
+            <h1 id="about-heading">About Me</h1>
+            <p>Welcome to my portfolio! I am a dedicated developer focused on creating semantic, accessible, and high-performance web applications.</p>
+            <p>I strongly believe in the power of the open web and strive to ensure that my projects meet the highest standards of the WCAG guidelines. Every user deserves an excellent experience, regardless of the device they use or their abilities.</p>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <p>&copy; <time datetime="2026">2026</time> [Your Name]. All rights reserved.</p>
+    </footer>
+
+    <button id="scrollTop" class="scroll-top" aria-label="Scroll to top">&uarr;</button>
+    <script src="script.js" defer></script>
+</body>
+</html>

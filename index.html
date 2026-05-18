@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio website of [Your Name], showcasing projects and skills.">
+    <title>Home | [Your Name] Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <header role="banner">
+        <nav aria-label="Main Navigation">
+            <div class="logo">
+                <a href="index.html" aria-label="Home"><strong>Portfolio.</strong></a>
+            </div>
+            <div class="nav-controls">
+                <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme" aria-pressed="false">🌓</button>
+                <button id="menuToggle" class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content" role="main">
+        <section class="hero reveal" aria-labelledby="hero-heading">
+            <h1 id="hero-heading">Hello, I'm [Your Name]</h1>
+            <p>A passionate web developer creating accessible and beautiful digital experiences.</p>
+            <a href="projects.html" class="btn">View My Work</a>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <p>&copy; <time datetime="2026">2026</time> [Your Name]. All rights reserved.</p>
+    </footer>
+
+    <button id="scrollTop" class="scroll-top" aria-label="Scroll to top">&uarr;</button>
+    <script src="script.js" defer></script>
+</body>
+</html>

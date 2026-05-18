@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore the portfolio projects created by [Your Name], featuring accessible and modern web applications.">
+    <title>Projects | [Your Name] Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <header role="banner">
+        <nav aria-label="Main Navigation">
+            <div class="logo">
+                <a href="index.html" aria-label="Home"><strong>Portfolio.</strong></a>
+            </div>
+            <div class="nav-controls">
+                <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme" aria-pressed="false">🌓</button>
+                <button id="menuToggle" class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html" aria-current="page">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content" role="main">
+        <section class="reveal" aria-labelledby="projects-heading">
+            <h1 id="projects-heading">My Projects</h1>
+            <p>A selection of my recent work. All projects are built with accessibility and performance in mind.</p>
+            
+            <div class="projects-grid">
+                <article class="project-card" aria-labelledby="project-1-title">
+                    <h2 id="project-1-title">Accessible E-Commerce</h2>
+                    <p>A fully semantic online store with screen reader support and keyboard navigation.</p>
+                    <a href="#" aria-label="View Accessible E-Commerce Project">View Project &rarr;</a>
+                </article>
+                <article class="project-card" aria-labelledby="project-2-title">
+                    <h2 id="project-2-title">Interactive Dashboard</h2>
+                    <p>A data visualization dashboard implementing high contrast charts and accessible data tables.</p>
+                    <a href="#" aria-label="View Interactive Dashboard Project">View Project &rarr;</a>
+                </article>
+                <article class="project-card" aria-labelledby="project-3-title">
+                    <h2 id="project-3-title">Component Library</h2>
+                    <p>A suite of accessible UI components following the WAI-ARIA authoring practices.</p>
+                    <a href="#" aria-label="View Component Library Project">View Project &rarr;</a>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <p>&copy; <time datetime="2026">2026</time> [Your Name]. All rights reserved.</p>
+    </footer>
+
+    <button id="scrollTop" class="scroll-top" aria-label="Scroll to top">&uarr;</button>
+    <script src="script.js" defer></script>
+</body>
+</html>
